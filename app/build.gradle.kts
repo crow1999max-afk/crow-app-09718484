@@ -12,7 +12,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "com.crowbuilt.dinnerdecidercrow"
+        applicationId = "com.mdskun.dinnerdecider"
         minSdk = 26
         targetSdk = 36
         versionCode = 1

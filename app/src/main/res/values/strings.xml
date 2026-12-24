@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">دوّر</string>
+    <string name="app_name">Dinner Decider</string>
     <string name="app_tagline">No more \"what\'s for dinner?\" 😄</string>
     <string name="nav_dinner_list">Dinner List</string>
     <string name="nav_spin_wheel">Spin the Wheel</string>
